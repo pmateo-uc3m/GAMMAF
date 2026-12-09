@@ -8,6 +8,8 @@
 
 This repository contains the source code for our [paper](https://arxiv.org/abs/2604.24477) introducing the **GAMMAF** framework.
 
+**Authorship:** This project has been entirely developed by Pablo Mateo Torrejón.
+
 ## Overview
 
 **GAMMAF** is an evaluation framework (not a defense by itself) to:
