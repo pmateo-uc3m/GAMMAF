@@ -36,7 +36,7 @@ Main components: a data-generation pipeline, a defense-benchmarking pipeline, an
 | `defense-models/` | Defense model implementations evaluated by the framework. |
 | `config-examples/` | Example YAML configurations. |
 | `prompts/` | Prompt templates (JSON). |
-| `experiments-Information-Sciences/` | Configs and result summaries for the *Information Sciences* submission. |
+| `experiments/` | Configs and result summaries for experiments. |
 | `auxiliary/` | Result analysis/display helpers. |
 
 ## Requirements
@@ -347,9 +347,7 @@ Notes:
 ## Timeline
 
 * 🚀 **21st Apr 2026:** First version published.
-* 📤 **13th May 2026:** Submitted to *Information Sciences*.
 * ✨ **29th Sep 2026:** Second version published.
-* 📝 **1st Oct 2026:** Review submitted to *Information Sciences*.
 
 ## License
 
